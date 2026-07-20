@@ -72,10 +72,8 @@ I’m open to:
 
 **Contact:**
 
-- 🌐 Portfolio / Website: _add your link here_  
-- 💼 LinkedIn: _add your link here_  
-- 📧 Email: _add your email here_  
-- 🧱 GitHub Issues / Discussions on relevant repos
+- 💼 X: https://x.com/HarukiIzum1vd
+- 📧 Email: haruki.izumo25@gmail.com
 
 ---
 
